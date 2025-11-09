@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Portofolio-Moderne</title>
+</head>
+<body class="bg-gradient-to-b from-white to-indigo-50">
+    
+    <!-- header -->
+     <header class="bg-white shadow-md fixed top-0 w-full z-10 mb-10">
+
+        <div class="container mx-auto flex justify-between items-center p-4 px-8 text-gray-700">
+            <!-- Logo -->
+            <div class="text-3xl font-bold">
+                Koy Dev 💻
+            </div>
+
+            <!-- Navigation -->
+            <nav class="space-x-4 font-medium">
+                <a href="#" class="hover:text-indigo-600 transition duration-300">Acceuil</a>
+                <a href="#" class="hover:text-indigo-600 transition duration-300">Projets</a>
+                <a href="#" class="hover:text-indigo-600 transition duration-300">Compétences</a>
+                <a href="#" class="hover:text-indigo-600 transition duration-300">Contact</a>
+            </nav>
+
+            <!-- Telecharger CV -->
+            <button class="bg-indigo-500 px-4 py-2 rounded-lg shadow-lg hover:bg-indigo-600 text-white hover:scale-105">Télécharger CV</button>
+          </div>
+     </header>
+
+     <!-- Section Hero -->
+     <section class="bg-gradient-to-r from-white to-violet-100 py-24 px-6 mt-24">
+        <div class="container mx-auto grid grid-cols-1 md:grid-cols-2 items-center gap-10">
+
+     <!-- Colonne gauche (texte) -->
+        <div class="text-center md:text-left">
+            <h3 class="text-lg text-violet-500 font-semibold mb-2">👋 Salut, je suis</h3>
+            <h1 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">Koy, développeur Front-End</h1>
+            <p class="text-gray-600 mb-6 leading-relaxed">
+                Passionné par la création d’expériences web modernes, performantes et élégantes avec
+                <span class="text-violet-500 font-semibold">React</span>, 
+                <span class="text-indigo-500 font-semibold">Tailwind CSS</span> et
+                <span class="text-purple-500 font-semibold">JavaScript</span>.
+            </p>
+
+            <button class="bg-violet-500 text-white px-6 py-3       rounded-lg shadow-lg hover:bg-violet-600 transition duration-300 hover:scale-105">
+            Voir mes projets 🚀
+            </button>
+        </div>
+
+        <!-- Colonne droite (image) -->
+        <div class="flex justify-center">
+            <img src="./assets/Profile1.jpg" alt="Illustration développeur" 
+           class="w-80 md:w-96 rounded-lg shadow-lg hover:-translate-y-2 transition duration-300">
+        </div>
+     </section>
+
+    <!-- Projets récents -->
+     <section class="bg-white">
+        <div class="container mx-auto text-center">
+
+            <!-- Projets récents -->
+            <h1 class="text-3xl font-semibold pb-4">Mes projets récents 🚀</h1>
+            <p class="text-gray-700 pb-12">Quelques réalisations dont je suis fier</p>
+
+            <!-- Disposition -->
+             <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8">
+
+                <!-- Carte 1-->
+                 <div class="bg-white rounded-xl shadow-lg hover:-translate-y-2 hover:shadow-xl transition duration-300 hover:shadow-xl">
+                    <img src="./assets/La-Montre-Connectee.png" alt="Montre-Connectee" class="object-cover rounded-t-lg">
+                    <h2 class="text-2xl font-semibold my-3">Montre-connectee</h2>
+                    <p class="text-gray-700 m-2">Site moderne responsive avec TailwindCSS</p>
+                    <button class="bg-indigo-500 px-2 py-1 m-2 rounded-lg shadow-lg text-white hover:bg-indigo-700 hover:scale-105">Voir le projet</button>
+                 </div>
+
+                <!-- Carte 2 -->
+                 <div class="bg-white rounded-xl shadow-lg hover:-translate-y-2 hover:shadow-xl transition duration-300 hover:shadow-xl">
+                    <img src="./assets/Nova-management.png" alt="Nova-management" class="object-cover rounded-t-lg">
+                    <h2 class="text-2xl font-semibold my-3">Nova-management</h2>
+                    <p class="text-gray-700 m-2">Site moderne responsive avec TailwindCSS</p>
+                    <button class="bg-indigo-500 px-2 py-1 m-2 rounded-lg shadow-lg text-white hover:bg-indigo-700 hover:scale-105">Voir le projet</button>
+                 </div>
+
+                <!-- Carte 3 -->
+                 <div class="bg-white  rounded-xl shadow-lg hover:-translate-y-2 hover:shadow-xl transition duration-300 hover:shadow-xl">
+                    <img src="./assets/NovaLearn.png" alt="NovaLearn" class="object-cover rounded-t-lg">
+                    <h2 class="text-2xl font-semibold my-3">NovaLearn</h2>
+                    <p class="text-gray-700 m-2">Site moderne responsive avec TailwindCSS</p>
+                    <button class="bg-indigo-500 px-2 py-1 m-2 rounded-lg shadow-lg text-white hover:bg-indigo-700 hover:scale-105">Voir le projet</button>
+                 </div>
+             </div>
+        </div>
+     </section>   
+     
+     <!-- Section Compétences techniques -->
+      <section class="bg-violet-50 text-center">
+        <div class="container mx-auto">
+
+            <!-- Titre -->
+            <h3 class="text-2xl font-medium">Mes compétences</h3>
+            <div class="grid grid-cols-2 py-10">
+                <div class="space-y-8">
+                    <p>HTML5</p>
+                    <p>CSS3</p>
+                </div>
+
+            </div>
+        </div>
+      </section>
+
+      <!-- section Contact -->
+       <section class="bg-violet-100 text" id="contact">
+        <div class="container mx-auto text-center mt-6">
+            <h3 class="text-xl font-medium py-4">Entrons en contact</h3>
+            <p class="pb-10">Disponible pour des collaborations ou des opportunités freelance.</p>
+            <button class="bg-indigo-500 py-2 px-6 rounded-lg text-white hover:bg-indigo-600 transition duration-300">M'envoyer un message</button>
+
+            <div class="space-x-6 py-4 flex justify-center">
+                <a href="#" class="text-blue-500 hover:text-blue-600">Github</a>
+                <a href="#" class="text-blue-500 hover:text-blue-600">Linkedln</a>
+                <a href="#" class="text-blue-500 hover:text-blue-600">e-mail</a>
+            </div>
+        </div>
+       </section>
+
+       <!-- Footer -->
+        <section class="bg-gradient-to-r from-gray-900 to-gray-800 py-14 text-center">
+            <div class="container mx-auto">
+                <div class="flex justify-center items-center space-x-4 mb-10">
+                    <a href="#"><img src="./assets/icoes/email.png" alt="mail" class="w-5 h-auto rounded-lg hover:scale-105 hover:opacity-80"></a>
+                    <a href="#"><img src="./assets/icoes/github (2).png" alt="github" class="w-5 h-auto rounded-lg hover:scale-105 hover:opacity-80"></a>
+                    <a href="#"><img src="./assets/icoes/facebook.png" alt="facebook" class="w-5 h-auto rounded-lg hover:scale-105 hover:opacity-80"></a>
+                    <a href="#"><img src="./assets/icoes/linkedin.png" alt="facebook" class="w-5 h-auto rounded-lg hover:scale-105 hover:opacity-80"></a>
+                </div>
+                <p class="text-sm">© 2025 Koy Dev — Tous droits réservés.</p>
+            </div>
+        </section>
+</body>
+</html>
